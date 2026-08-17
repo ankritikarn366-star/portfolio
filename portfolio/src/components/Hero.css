@@ -1,0 +1,198 @@
+.hero{
+    width:100%;
+    min-height:100vh;
+    background:linear-gradient(135deg,#7d5df2,#9575f6,#b79cff);
+    display:flex;
+    align-items:center;
+    padding:100px 10%;
+}
+
+.hero-content{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:70px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h3{
+    color:white;
+    font-size:24px;
+    font-weight:400;
+    margin-bottom:10px;
+}
+
+.hero-text h1{
+    color:white;
+    font-size:72px;
+    font-weight:700;
+    margin-bottom:10px;
+    line-height:1.1;
+}
+
+.hero-text h1 span{
+    color:#f8f5ff;
+}
+
+.hero-text h2{
+    color:white;
+    font-size:34px;
+    font-weight:500;
+    margin-bottom:25px;
+}
+
+.hero-text p{
+    color:rgba(255,255,255,.95);
+    font-size:20px;
+    line-height:1.8;
+    max-width:620px;
+    margin-bottom:40px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.view-btn,
+.download-btn{
+    text-decoration:none;
+    background:white;
+    color:#7c5ce6;
+    padding:16px 34px;
+    border-radius:50px;
+    font-size:17px;
+    font-weight:600;
+    transition:.35s;
+}
+
+.view-btn:hover,
+.download-btn:hover{
+    background:#7c5ce6;
+    color:white;
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,.2);
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.image-card{
+    width:430px;
+    height:500px;
+    border-radius:35px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(20px);
+    padding:18px;
+    transition:.4s;
+}
+
+.image-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 25px 45px rgba(0,0,0,.25);
+}
+
+.image-card img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:25px;
+}
+
+@media(max-width:992px){
+
+.hero{
+    padding:90px 8%;
+}
+
+.hero-content{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-text p{
+    margin:auto auto 35px;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.hero-text h1{
+    font-size:58px;
+}
+
+.hero-text h2{
+    font-size:28px;
+}
+
+.image-card{
+    width:360px;
+    height:430px;
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+    padding:80px 6%;
+}
+
+.hero-text h1{
+    font-size:46px;
+}
+
+.hero-text h2{
+    font-size:24px;
+}
+
+.hero-text h3{
+    font-size:20px;
+}
+
+.hero-text p{
+    font-size:17px;
+}
+
+.image-card{
+    width:300px;
+    height:370px;
+}
+
+.view-btn,
+.download-btn{
+    width:100%;
+    text-align:center;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-text h1{
+    font-size:38px;
+}
+
+.hero-text h2{
+    font-size:20px;
+}
+
+.hero-text p{
+    font-size:16px;
+}
+
+.image-card{
+    width:260px;
+    height:320px;
+}
+
+}
